@@ -17,7 +17,7 @@ The source bears that out. It is built verb-first — equipping, unequipping, ex
 | **Contents** | 13 source files · 1 map · 9 icon sheets · 4 sounds |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/celestial-chaos
+https://atomixentertainment.org/celestial-chaos
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
